@@ -1,0 +1,5 @@
+{
+  "name": "React to Native Migrator",
+  "description": "An intelligent assistant powered by Gemini 2.5 Flash to automatically migrate React web code to React Native, complete with styling conversion and explanations.",
+  "requestFramePermissions": []
+}
